@@ -1,0 +1,19 @@
+# netlify.toml
+[build]
+  # Command to build your static site (if any, e.g., if you had a build step for JS/CSS)
+  # For simple HTML/CSS/JS, you might not need a build command or can use a placeholder
+  command = "echo 'No build command needed for static files, functions will be built separately'"
+  publish = "." # Directory containing your static files (index.html, script.js, style.css)
+
+[functions]
+  directory = "netlify/functions" # Directory where your Netlify Functions are located
+  # optional: specify a Node.js version if needed
+  # node_bundler = "esbuild" # Recommended for faster builds and smaller function sizes
+  # external_node_modules = ["express"] # If your functions use Express within serverless-http
+
+# Example redirect for your send-email function
+# This makes it accessible at /api/send-email
+[[redirects]]
+  from = "/api/send-email"
+  to = "/.netlify/functions/send-email"
+  status = 200

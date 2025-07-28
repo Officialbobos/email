@@ -1,0 +1,22 @@
+# .gitignore
+# Environment variables file for local development
+.env
+
+# Node.js dependencies
+node_modules/
+
+# Netlify Function's specific dependencies
+netlify/functions/node_modules/
+
+# macOS system files
+.DS_Store
+
+# npm debug logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# build directories
+dist/
+build/
+.parcel-cache/
